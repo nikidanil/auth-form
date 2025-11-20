@@ -7,9 +7,9 @@ interface InputProps {
 	withAsterisk?: boolean;
 }
 
-export const Input = ({ type, name, label, placeholder, icon, withAsterisk = false }: InputProps) => {
+export const TextInput = ({ type, name, label, placeholder, icon, withAsterisk = false }: InputProps) => {
 	return (
-		<div className='w-2xs'>
+		<div className='w-2xs mb-5'>
 			<label htmlFor={name} className='block text-sm/6 text-left font-medium text-white'>
 				{label}
 				{withAsterisk && <span className='text-red-400 pl-1'>*</span>}
