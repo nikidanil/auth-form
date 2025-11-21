@@ -1,12 +1,12 @@
 import './App.css';
-import { Input } from './components/Input';
+import { Signup } from './components';
 
 function App() {
-	return (
-		<div>
-			<Input type='text' name='Имя' label='Имя' placeholder='Введите имя' withAsterisk />
-		</div>
-	);
+	const onSubmit = (data: Record<string, string>) => {
+		console.log(data);
+	};
+
+	return <Signup onSubmit={onSubmit} />;
 }
 
 export default App;
